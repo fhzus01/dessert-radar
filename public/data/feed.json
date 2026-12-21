@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T10:14:51.590Z",
+  "updatedAt": "2026-12-21T22:34:36.514Z",
   "city": "서울",
   "areas": [
     "홍대",
@@ -23,24 +23,20 @@
     "서울 루프탑",
     "서울 티라미수",
     "서울 한정선",
-    "서울 연말모임",
     "서울 대형카페",
     "서울 모찌",
-    "서울 찹쌀떡",
     "서울 초콜릿",
     "서울 핸드드립",
+    "서울 찹쌀떡",
     "서울 빵지순례",
     "서울 피스타치오",
     "서울 에그타르트",
     "서울 치즈케이크",
     "서울 생딸기",
-    "서울 아이스크림",
     "서울 간식",
     "서울 가볼만한",
-    "서울 도레도레",
     "서울 파블로바",
     "서울 강남역카페",
-    "서울 수플레",
     "서울 하츠베이커리",
     "서울 딸기케이크",
     "서울 생크림빵",
@@ -48,206 +44,17 @@
     "서울 마사비스"
   ],
   "stats": {
-    "fetched": 103,
-    "blockedByRobots": 13,
+    "fetched": 0,
+    "blockedByRobots": 0,
     "failed": 0,
     "skippedBudget": 0,
-    "candidates": 299,
-    "ruleKept": 294,
-    "kept": 294,
+    "candidates": 294,
+    "ruleKept": 292,
+    "kept": 292,
     "ai": null
   },
-  "crawlReport": [
-    {
-      "host": "m.blog.naver.com",
-      "tried": 103,
-      "ok": 103,
-      "emptyText": 0,
-      "withImage": 103,
-      "robots": 0,
-      "http": {},
-      "notHtml": 0,
-      "error": {},
-      "example": "",
-      "avgText": 2792
-    },
-    {
-      "host": "cafe.daum.net",
-      "tried": 2,
-      "ok": 0,
-      "emptyText": 0,
-      "withImage": 0,
-      "robots": 2,
-      "http": {},
-      "notHtml": 0,
-      "error": {},
-      "example": "robots.txt 차단 ← https://cafe.daum.net/middlecoffeeschool30/3Fc2/742",
-      "avgText": 0
-    },
-    {
-      "host": "altlana1030.tistory.com",
-      "tried": 1,
-      "ok": 0,
-      "emptyText": 0,
-      "withImage": 0,
-      "robots": 1,
-      "http": {},
-      "notHtml": 0,
-      "error": {},
-      "example": "robots.txt 차단 ← https://altlana1030.tistory.com/150",
-      "avgText": 0
-    },
-    {
-      "host": "ksk5533.tistory.com",
-      "tried": 1,
-      "ok": 0,
-      "emptyText": 0,
-      "withImage": 0,
-      "robots": 1,
-      "http": {},
-      "notHtml": 0,
-      "error": {},
-      "example": "robots.txt 차단 ← https://ksk5533.tistory.com/54",
-      "avgText": 0
-    },
-    {
-      "host": "mingky-hyung-a.com",
-      "tried": 1,
-      "ok": 0,
-      "emptyText": 0,
-      "withImage": 0,
-      "robots": 1,
-      "http": {},
-      "notHtml": 0,
-      "error": {},
-      "example": "robots.txt 차단 ← https://mingky-hyung-a.com/1227",
-      "avgText": 0
-    },
-    {
-      "host": "yeseo13.tistory.com",
-      "tried": 1,
-      "ok": 0,
-      "emptyText": 0,
-      "withImage": 0,
-      "robots": 1,
-      "http": {},
-      "notHtml": 0,
-      "error": {},
-      "example": "robots.txt 차단 ← https://yeseo13.tistory.com/68",
-      "avgText": 0
-    },
-    {
-      "host": "godblessu1.tistory.com",
-      "tried": 1,
-      "ok": 0,
-      "emptyText": 0,
-      "withImage": 0,
-      "robots": 1,
-      "http": {},
-      "notHtml": 0,
-      "error": {},
-      "example": "robots.txt 차단 ← https://godblessu1.tistory.com/512",
-      "avgText": 0
-    },
-    {
-      "host": "hongdaioffice.tistory.com",
-      "tried": 1,
-      "ok": 0,
-      "emptyText": 0,
-      "withImage": 0,
-      "robots": 1,
-      "http": {},
-      "notHtml": 0,
-      "error": {},
-      "example": "robots.txt 차단 ← https://hongdaioffice.tistory.com/291",
-      "avgText": 0
-    },
-    {
-      "host": "nippercrew.tistory.com",
-      "tried": 1,
-      "ok": 0,
-      "emptyText": 0,
-      "withImage": 0,
-      "robots": 1,
-      "http": {},
-      "notHtml": 0,
-      "error": {},
-      "example": "robots.txt 차단 ← https://nippercrew.tistory.com/149",
-      "avgText": 0
-    },
-    {
-      "host": "idea08744.tistory.com",
-      "tried": 1,
-      "ok": 0,
-      "emptyText": 0,
-      "withImage": 0,
-      "robots": 1,
-      "http": {},
-      "notHtml": 0,
-      "error": {},
-      "example": "robots.txt 차단 ← https://idea08744.tistory.com/22",
-      "avgText": 0
-    },
-    {
-      "host": "dailypickmag.tistory.com",
-      "tried": 1,
-      "ok": 0,
-      "emptyText": 0,
-      "withImage": 0,
-      "robots": 1,
-      "http": {},
-      "notHtml": 0,
-      "error": {},
-      "example": "robots.txt 차단 ← https://dailypickmag.tistory.com/29",
-      "avgText": 0
-    },
-    {
-      "host": "tang-j.tistory.com",
-      "tried": 1,
-      "ok": 0,
-      "emptyText": 0,
-      "withImage": 0,
-      "robots": 1,
-      "http": {},
-      "notHtml": 0,
-      "error": {},
-      "example": "robots.txt 차단 ← https://tang-j.tistory.com/10",
-      "avgText": 0
-    },
-    {
-      "host": "wjdekduddl2.tistory.com",
-      "tried": 1,
-      "ok": 0,
-      "emptyText": 0,
-      "withImage": 0,
-      "robots": 1,
-      "http": {},
-      "notHtml": 0,
-      "error": {},
-      "example": "robots.txt 차단 ← https://wjdekduddl2.tistory.com/300",
-      "avgText": 0
-    }
-  ],
+  "crawlReport": [],
   "errors": [
-    "fetch failed",
-    "fetch failed",
-    "fetch failed",
-    "fetch failed",
-    "fetch failed",
-    "fetch failed",
-    "fetch failed",
-    "fetch failed",
-    "fetch failed",
-    "fetch failed",
-    "fetch failed",
-    "fetch failed",
-    "fetch failed",
-    "fetch failed",
-    "fetch failed",
-    "fetch failed",
-    "fetch failed",
-    "fetch failed",
-    "fetch failed",
     "fetch failed",
     "fetch failed",
     "fetch failed",
@@ -385,11 +192,11 @@
       "type": "gu"
     },
     {
-      "label": "중구",
+      "label": "서초구",
       "type": "gu"
     },
     {
-      "label": "서초구",
+      "label": "중구",
       "type": "gu"
     },
     {
@@ -601,7 +408,7 @@
     {
       "keyword": "초콜릿",
       "count": 4,
-      "diff": 4
+      "diff": 0
     }
   ],
   "discovered": [],
@@ -653,7 +460,6 @@
     "찹쌀떡",
     "피스타치오",
     "모찌",
-    "도레도레",
     "파블로바",
     "초콜릿",
     "에그타르트",
@@ -661,9 +467,7 @@
     "간식",
     "가볼만한",
     "모임",
-    "수플레",
     "생딸기",
-    "아이스크림",
     "빵지순례",
     "하츠베이커리",
     "딸기케이크",
@@ -991,8 +795,8 @@
       "at": "2026-11-04T15:44:05.960Z"
     },
     "아이스크림": {
-      "ratio": 1,
-      "at": "2026-12-18T19:23:26.874Z"
+      "ratio": 0,
+      "at": "2026-12-21T22:27:57.731Z"
     },
     "즐기": {
       "ratio": 0,
@@ -1107,8 +911,8 @@
       "at": "2026-12-18T19:23:24.331Z"
     },
     "수플레": {
-      "ratio": 0.93,
-      "at": "2026-12-18T19:23:25.296Z"
+      "ratio": 0,
+      "at": "2026-12-21T22:27:47.235Z"
     },
     "팀홀튼": {
       "ratio": 0,
@@ -1548,7 +1352,7 @@
     },
     "버거킹": {
       "ratio": 0,
-      "at": "2026-12-18T19:23:27.504Z"
+      "at": "2026-12-21T22:27:26.247Z"
     },
     "와퍼": {
       "ratio": 0,
@@ -1568,7 +1372,7 @@
     },
     "스테이크": {
       "ratio": 0,
-      "at": "2026-12-18T19:23:25.929Z"
+      "at": "2026-12-21T22:27:15.754Z"
     },
     "망원시장": {
       "ratio": 0,
@@ -1655,8 +1459,8 @@
       "at": "2026-11-20T15:45:21.280Z"
     },
     "도레도레": {
-      "ratio": 0.87,
-      "at": "2026-12-18T19:23:26.235Z"
+      "ratio": 0,
+      "at": "2026-12-21T22:27:36.739Z"
     },
     "크로플": {
       "ratio": 0.87,
@@ -4339,42 +4143,6 @@
       ],
       "popup": false,
       "crawled": true
-    },
-    {
-      "title": "도레도레 서울모찌치즈케이크",
-      "desc": "토요일 아침 부터 첫째가 서울모찌치즈케이크 라는 것을 알려줌. ​ ​ 저스틴 비버가 한국와서 먹고가서 유명해졌다고 함. ​ 도데체 우리가 저스틴 비버를 언제 부터...놓은 미용실에서 머리를 깎고 ​ 집에서 제일 가까운 도레도레 광교점으로 쐈다. ​ 서울모찌치즈케이크 딸기 1조각에 17,900 원 ​ 샤인머스켓과 블루베리는 좀...",
-      "link": "https://blog.naver.com/nomnol/224523919461",
-      "source": "사소한 감흥들",
-      "date": "2026-12-20T06:40:00.000Z",
-      "thumb": "https://search4.kakaocdn.net/argon/130x130_85_c/CF7EfyFjY20",
-      "type": "blog",
-      "query": "서울 도레도레",
-      "collectedAt": "2026-12-20T08:53:19.002Z",
-      "area": "",
-      "gu": "",
-      "seoul": true,
-      "keywords": [],
-      "popup": false,
-      "crawled": true,
-      "body": "토요일 아침 부터 첫째가 서울모찌치즈케이크 라는 것을 알려줌. \n ​ \n ​ \n 저스틴 비버가 한국와서 먹고가서 유명해졌다고 함. \n ​ \n 도데체 우리가 저스틴 비버를 언제 부터 그렇게 뭐 드시는지까지 챙겼는지 모르겠지만 \n ​ \n 뭔가 빠른 시간 내에 구해다가 몰래 깜짝쇼 해줄 수 있을 것 같은 비장함에 사로잡힘. \n 비장한 느낌이 듬. \n 10시에 예약해놓은 미용실에서 머리를 깎고 \n ​ \n 집에서 제일 가까운 도레도레 광교점으로 쐈다. \n ​ \n 서울모찌치즈케이크 딸기 1조각에 17,900 원 \n ​ \n 샤인머스켓과 블루베리는 좀 더 저렴. \n ​ \n ​ \n 웨이팅이 극심할 것으로 예상했는데 매장에 손님이 1그룹 있었고 \n ​ \n 모찌케익은 재고가 많이 남아 있었고 인당 구매 제한도 없다고 한다. 역시 경기도가 조용하고 좋음. \n ​ \n 블루베리맛 \n ​ \n 초코맛도 있었는데 이건 skip 하는 걸로. \n ​ \n 모찌케익 사서 오는 길에 동네 마트에서 저렴하게 세일하는 목살을 점심으로 구워 먹으려고 한 팩 샀는데 \n ​ \n 이 케익 뒤에 숨기고, \"첫째야 ~ 너 줄려고 이거 사왔어 나와봐\" 하곤 첫째 나와서 목살을 한 팩 줬다. \n ​ \n 첫째가 \"뭐지 이 아버지는\" 표정 들어갈때 모찌케익 작렬 시킴. \n ​ \n ​ \n 첫째도 둘째도 되게 좋아했다. \n ​ \n ​ \n #도레도레 \n #저스틴비버모찌케익 \n #서울모찌케익"
-    },
-    {
-      "title": "진짜 명동 마라탕 맛집 '신룽푸마라탕 명동점' 직장인 10% 할인 (밥 무한리필, 아이스크림 서비스)",
-      "desc": "명동점 서울특별시 중구 명동7가길 20 2층 신룽푸마라탕 직장인들도 즐겨 찾는 명동 마라탕 맛집이라 기대하고 방문했습니다! 🧡 위치 & 외관 🧡 신룽푸마라탕 명동점은 을지로입구역 6번 출구로 나와 애플스토어 뒤편에 위치해 있어요! 외관에 큼지막하게 마라탕이라고 적혀 있어서 찾기 어렵지 않았답니다! 🧡 분위기...",
-      "link": "https://blog.naver.com/hikey95/224523920067",
-      "source": "세상을 맛보는 덕또",
-      "date": "2026-12-20T06:40:00.000Z",
-      "thumb": "https://blogthumb.pstatic.net/MjAyNjEyMjBfMjYx/MDAxNzk3NzQ4NTExMjk4.4xq5295vk33QIpX0f95pCEyQ9RcXVVLOEN2udohvu_Ig.N_L30olVycw6qioyTMbLLH3LHNoZNphX9JmQ9ICy1B4g.JPEG/KakaoTalk_20261220_143446778_18.jpg?type=w2",
-      "type": "blog",
-      "query": "서울 아이스크림",
-      "collectedAt": "2026-12-20T08:54:02.533Z",
-      "area": "",
-      "gu": "중구",
-      "seoul": true,
-      "keywords": [],
-      "popup": false,
-      "crawled": true,
-      "body": "⭐ 덕 또 인 증 ⭐ \n 연말엔 명동이쥬~~?! \n 오늘은 신세계백화점 크리스마스 전광판 구경하고 \n 뜨끈하게 마라탕 한 그릇 먹기 좋은 \n 맛집을 소개해드립니다! \n 명동에서 근무하는 친구에게 물어봤더니 \n 마라탕 맛집으로 추천해준 곳인데요! \n ​ \n 바로바로 \n 🧡 신룽푸마라탕 명동점 🧡 \n https://naver.me/55rjzYFg \n 네이버지도 \n 신룽푸마라탕 명동점\n naver.me\n 신룽푸마라탕 명동점 \n 서울특별시 중구 명동7가길 20 2층 신룽푸마라탕\n 이 블로그의 체크인 \n 이 장소의 다른 글\n 직장인들도 즐겨 찾는 \n 명동 마라탕 맛집이라 기대하고 방문했습니다! \n 🧡 위치 & 외관 🧡 \n 신룽푸마라탕 명동점은 \n 을지로입구역 6번 출구로 나와 \n 애플스토어 뒤편에 위치해 있어요! \n 외관에 큼지막하게 마라탕이라고 \n 적혀 있어서 찾기 어렵지 않았답니다! \n 🧡 분위기 & 내부 🧡 \n 저희는 주말 점심에 방문했는데요! \n 이미 많은 손님분들이 계셨고 \n 4인석 테이블이 10개 이상 있어서 \n 매장도 꽤 넓더라구요! \n 내부에는 10년 넘은 맛집이라는 \n 현수막도 걸려 있었는데요! \n 사장님께서 마라탕에 진심이신 느낌이라 \n 더욱 기대가 되었습니다! \n 혼자 식사하시는 직장인분들도 많아서 \n 혼밥하기에도 부담 없는 분위기였어요! \n 🧡 명동 직장인 할인 🧡 \n 매장 앞에는 단골손님들의 것으로 보이는 \n 쿠폰도 정말 많았는데요! \n 특히 명동 인근 직장인분들은 \n 출입증이나 유니폼으로 인증하면 \n 점심시간 동안 주메뉴 10% 할인까지! \n 괜히 직장인들의 찐맛집이 \n 아니구나 싶더라구요!!!! \n 🧡 메뉴 & 주문 🧡 \n 메뉴는 마라탕, 마라반, 마라샹궈부터 \n 마라로제샹궈, 크림새우, 꿔바로우, \n 볶음밥, 마라볶음밥, 미니전까지! \n 생각보다 메뉴가 다양하더라구요! \n ​ \n 셀프바에서 원하는 재료를 \n 취향껏 담아서 주문하면 되는데요! \n 야채와 당면, 꼬치류가 깔끔하게 관리되고 \n 계란후라이도 따로 준비되어 있었어요! \n 저희는 야채와 꼬치, 고기까지 \n 듬뿍 담아서 \n ✨ 마라탕 2단계 ✨ \n ✨ 꿔바로우 ✨ \n 이렇게 주문했습니다! \n 🧡 깔끔한 셀프바 🧡 \n 물, 컵, 앞접시, 소스는 \n 셀프로 가져오시면 되는데요! \n 식기류가 살균기에 정리되어 있어서 \n 위생 관리에 신경 쓰시는 느낌이었어요! \n 소스뿐만 아니라 공기밥도 무한리필이라 \n 든든하게 식사하고 싶으신 분들께 \n 정말 좋을 것 같았습니다! \n 🧡 땅콩 풍미 가득한 마라탕 🧡 \n 주문하고 5분 정도 기다리니 \n 음식이 나왔는데요! \n 딱 봐도 국물이 정말 진해 보이죠?! \n 숙주와 야채, 면까지 푹 익어서 \n 후들후들한 식감이 살아있더라구요! \n 유부를 소스에 푹 찍어서 한입! \n 고기도 소스에 콕 찍어서 한입! \n 분모자와 중국당면도 충분히 익어서 \n 쫄깃쫄깃하니 정말 맛있었어요! \n ​ \n 특히 가장 마음에 들었던 것은 국물! \n 땅콩소스의 고소한 풍미가 진하게 느껴지고 \n 물맛이 거의 느껴지지 않더라구요! \n ​ \n 가끔 마라탕을 먹다 보면 \n 국물이 묽어서 아쉬울 때가 있는데 \n 여기는 전혀 아니였습니다! \n ​ \n 고소하면서도 얼얼한 풍미가 진해서 \n 계속 국물을 떠먹게 되는 맛이었습니다! \n 진한 국물을 좋아하시는 분들께 \n 추천드리고 싶은 명동 마라탕 맛집이에요! \n 🧡 겉바속쫀 꿔바로우 🧡 \n 꿔바로우는 총 8조각이 나오는데요! \n 우리가 흔히 아는 새콤달콤한 소스에 \n 먹기 좋은 크기로 나왔습니다! \n 고기의 두께는 평범한 편이었지만 \n 튀김옷이 정말 맛있더라구요! \n ​ \n 겉은 바삭바삭하고 \n 안쪽은 전분 특유의 쫀득쫀득한 식감! \n 얼얼한 마라탕을 먹다가 \n 새콤달콤한 꿔바로우를 한입 먹으니 \n 환상의 궁합이었습니다! \n 🧡 후식 아이스크림까지 서비스! 🧡 \n 그리고 진짜 마지막으로는 \n 아이스크림까지 먹을 수 있답니다! \n 원하는 아이스크림을 직접 떠서 \n 먹을 수 있는 셀프 서비스인데요! \n 얼얼한 마라탕을 먹고 나서 \n 부드러운 아이스크림을 한입 먹으니 \n 입안이 깔끔하게 정리되더라구요! \n 이런 소소한 서비스까지 있으니 \n 직장인분들이 자주 방문하시는 이유를 \n 알 것 같았습니다! \n !!!! ⭐ 덕 또 총 평 ⭐ !!!! \n 신룽푸마라탕 명동점은 \n 깔끔한 식재료 관리부터 \n 땅콩 풍미가 진한 마라탕까지 \n 정말 만족스러웠던 곳입니다! \n ​ \n 겉은 바삭하고 속은 쫀득한 꿔바로우에 \n 공기밥 무한리필, 후식 아이스크림까지! \n ​ \n 혼밥하기에도 부담 없고 \n 직장인 점심 식사로도 추천드려요! \n 연말에 신세계백화점이나 롯데백화점 \n 크리스마스 장식 구경하시고 \n 뜨끈한 명동 마라탕 맛집을 찾으신다면! \n 신룽푸마라탕 명동점 \n 완전 추천드립니다!!!!! 🧡"
     },
     {
       "title": "[루이비통 비저너리 저니] 신세계본점LV더플레이스서울♡박정현셰프루이비통디너♡JP at Louis Vuitton",
